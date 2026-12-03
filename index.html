@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow Yoga — студия йоги и растяжки в Екатеринбурге</title>
+  <meta name="description" content="Flow Yoga — камерная студия йоги и практик движения в Екатеринбурге. Хатха-йога, растяжка и стретчинг в небольших группах до 8 человек. Выбирайте преподавателя и записывайтесь через ВКонтакте или Telegram.">
+  <meta name="theme-color" content="#F5F2EA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flow Yoga — студия йоги и растяжки в Екатеринбурге">
+  <meta property="og:description" content="Камерная студия йоги и практик движения. Группы до 8 человек, три направления, два преподавателя. Запись через чат-бот.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Flow Yoga — на главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+          <path d="M20 31c0-8.5 4.5-13.5 12-15-1 8.5-5 13-12 15Z" fill="currentColor" opacity=".85"/>
+          <path d="M20 31c0-8.5-4.5-13.5-12-15 1 8.5 5 13 12 15Z" fill="currentColor" opacity=".55"/>
+          <path d="M20 31V13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">Flow <em>Yoga</em></span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#directions">Направления</a>
+        <a href="#about">О студии</a>
+        <a href="#teachers">Преподаватели</a>
+        <a href="#pricing">Стоимость</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="btn btn--small js-open-booking" type="button">Записаться</button>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__media">
+        <img src="assets/img/hero.webp"
+             alt="Женщина спокойно практикует йогу в светлом пространстве"
+             width="1920" height="1280" fetchpriority="high">
+      </div>
+      <div class="container hero__inner">
+        <p class="eyebrow eyebrow--light">Екатеринбург · камерная студия</p>
+        <h1 id="heroTitle">Найдите время для себя и своего тела</h1>
+        <p class="hero__lead">Занимайтесь в небольшой группе, где преподаватель видит каждого. Три направления йоги и движения, два мастера и удобная запись через чат-бот.</p>
+        <ul class="hero__facts" aria-label="Коротко о студии">
+          <li>Не более 8 человек в группе</li>
+          <li>3 направления практики</li>
+          <li>2 преподавателя на выбор</li>
+          <li>Удобная запись через чат-бот</li>
+        </ul>
+        <div class="hero__actions">
+          <button class="btn btn--primary js-open-booking" type="button">Выбрать занятие</button>
+          <p class="hero__hint">Расписание и доступные места можно посмотреть в чат-боте</p>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#directions" aria-label="Перейти к направлениям">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Направления -->
+    <section class="section" id="directions" aria-labelledby="directionsTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Практики</p>
+          <h2 id="directionsTitle">Выберите практику в своём ритме</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card practice-card">
+            <div class="card__media">
+              <img src="assets/img/hatha.webp"
+                   alt="Спокойная практика хатха-йоги на коврике" width="900" height="700" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3>Хатха-йога</h3>
+              <p class="card__subtitle">База и дыхание</p>
+              <p>Спокойная последовательная практика с освоением асан, вниманием к дыханию и положению тела. Подходит тем, кто хочет познакомиться с основами йоги и выстроить регулярную практику.</p>
+            </div>
+          </article>
+          <article class="card practice-card">
+            <div class="card__media">
+              <img src="assets/img/stretch.webp"
+                   alt="Мягкое упражнение на растяжку в спокойном помещении" width="900" height="700" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3>Растяжка</h3>
+              <p class="card__subtitle">Мягкое восстановление</p>
+              <p>Плавные упражнения для развития гибкости и снятия ощущения скованности. Без резких движений и стремления к максимальной амплитуде.</p>
+            </div>
+          </article>
+          <article class="card practice-card">
+            <div class="card__media">
+              <img src="assets/img/stretching.webp"
+                   alt="Динамичное упражнение на подвижность тела" width="900" height="700" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3>Стретчинг</h3>
+              <p class="card__subtitle">Активная работа с мобильностью</p>
+              <p>Более динамичная практика для развития подвижности и амплитуды движений. Для тех, кому нравится активная работа с телом.</p>
+            </div>
+          </article>
+        </div>
+        <div class="section__action">
+          <button class="btn btn--outline js-open-booking" type="button">Помогите выбрать практику</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section section--sand" id="advantages" aria-labelledby="advantagesTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Почему Flow Yoga</p>
+          <h2 id="advantagesTitle">Внимание к каждому — не просто слова</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="advantage">
+            <div class="advantage__media">
+              <img src="assets/img/adv-group.webp"
+                   alt="Небольшая группа занимается йогой" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <h3>Небольшие группы</h3>
+            <p>Одновременно занимаются не более 8 человек. Преподаватель видит каждого и может уделить внимание технике выполнения упражнений.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__media">
+              <img src="assets/img/adv-style.webp"
+                   alt="Спокойная атмосфера практики в студии" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <h3>Разные стили преподавания</h3>
+            <p>Вы можете выбрать Анну или Дашу — в зависимости от того, какой подход к практике вам ближе.</p>
+          </article>
+          <article class="advantage">
+            <div class="advantage__media">
+              <img src="assets/img/adv-tempo.webp"
+                   alt="Медитативная практика в естественном свете" width="600" height="450" loading="lazy" decoding="async">
+            </div>
+            <h3>Комфортный темп</h3>
+            <p>Здесь не нужно ни с кем соревноваться. Важно прислушиваться к себе и двигаться в своём ритме.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- О студии и преподавателях -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">О студии</p>
+          <h2 id="aboutTitle">Flow Yoga — пространство, где можно быть собой</h2>
+        </div>
+        <div class="about__intro">
+          <div class="about__text">
+            <p>Flow Yoga — небольшая студия, созданная для тех, кто хочет уделять внимание себе и своему телу.</p>
+            <p>Мы верим, что движение должно приносить пользу, а не становиться испытанием. Поэтому занимаемся в небольших группах, внимательно относимся к каждому участнику и не требуем от вас соответствовать чужим ожиданиям.</p>
+            <p>В студии работают два преподавателя с разными стилями ведения практики. Вы можете выбрать того, чей подход вам ближе.</p>
+          </div>
+          <figure class="about__photo">
+            <img src="assets/img/studio-interior.webp"
+                 alt="Светлое уютное пространство студии с ковриками для йоги" width="1000" height="750" loading="lazy" decoding="async">
+            <figcaption>Светлое пространство студии · натуральные материалы и мягкий свет</figcaption>
+          </figure>
+        </div>
+
+        <div class="teachers" id="teachers" aria-labelledby="teachersTitle">
+          <h3 id="teachersTitle" class="teachers__title">Два преподавателя — два подхода</h3>
+          <div class="grid grid--2">
+            <article class="card teacher-card">
+              <div class="card__media card__media--portrait">
+                <img src="assets/img/teacher-anna.webp"
+                     alt="Портрет Анны, основателя студии" width="800" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="card__body">
+                <h4>Анна</h4>
+                <p class="card__subtitle">Основатель студии, преподаватель</p>
+                <p>Спокойный и структурированный подход к практике. Особое внимание уделяет дыханию, базовым асанам и правильной технике выполнения упражнений.</p>
+              </div>
+            </article>
+            <article class="card teacher-card">
+              <div class="card__media card__media--portrait">
+                <img src="assets/img/teacher-dasha.webp"
+                     alt="Портрет Даши, преподавателя студии" width="800" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="card__body">
+                <h4>Даша</h4>
+                <p class="card__subtitle">Преподаватель</p>
+                <p>Более динамичный стиль занятий, внимание к мобильности, амплитуде и свободе движения. Помогает постепенно расширять возможности тела.</p>
+              </div>
+            </article>
+          </div>
+          <p class="teachers__note">Оба преподавателя ведут все три направления. Вы можете выбрать любого из них независимо от выбранной практики.</p>
+          <p class="quote">«Мы не просим вас соответствовать идеалу. Мы предлагаем уделить внимание себе».</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Принципы -->
+    <section class="section section--sage" id="principles" aria-labelledby="principlesTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Наш подход</p>
+          <h2 id="principlesTitle">В Flow Yoga не нужно ничего доказывать</h2>
+        </div>
+        <div class="grid grid--4 principles">
+          <div class="principle"><span class="principle__index">01</span><p><strong>Без боли и насилия над собой.</strong> Если чувствуете дискомфорт, остановитесь и сообщите преподавателю.</p></div>
+          <div class="principle"><span class="principle__index">02</span><p><strong>Без сравнений.</strong> У каждого свой уровень подготовки и свой темп.</p></div>
+          <div class="principle"><span class="principle__index">03</span><p><strong>С вниманием к каждому.</strong> Небольшие группы позволяют преподавателю видеть участников и корректировать практику.</p></div>
+          <div class="principle"><span class="principle__index">04</span><p><strong>Без обязательств.</strong> Вы сами выбираете занятия и частоту посещений.</p></div>
+        </div>
+        <p class="accent-phrase">«Регулярность важнее интенсивности»</p>
+      </div>
+    </section>
+
+    <!-- Как записаться -->
+    <section class="section" id="booking" aria-labelledby="bookingTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Запись</p>
+          <h2 id="bookingTitle">Найдите время для себя</h2>
+          <p class="section__lead">Выберите направление, преподавателя и удобную дату. Записаться можно самостоятельно через чат-бот — без звонков и ожидания ответа администратора.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="step__number">1</span><div><h3>Выберите направление</h3><p>Хатха-йога, растяжка или стретчинг.</p></div></li>
+          <li class="step"><span class="step__number">2</span><div><h3>Выберите преподавателя</h3><p>Анна, Даша или вариант «Без разницы».</p></div></li>
+          <li class="step"><span class="step__number">3</span><div><h3>Выберите дату</h3><p>Выберите доступную дату и заполните короткую форму записи.</p></div></li>
+        </ol>
+        <div class="section__action">
+          <button class="btn btn--primary js-open-booking" type="button">Выбрать занятие</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section section--sand" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Отзывы</p>
+          <h2 id="reviewsTitle">Что говорят наши ученики</h2>
+        </div>
+        <div class="grid grid--3">
+          <figure class="review-card">
+            <blockquote>«Мне очень нравится камерная атмосфера студии. Здесь никто никуда не торопит, можно заниматься в своём темпе и не переживать, что что-то не получается».</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">О</span><span><strong>Ольга</strong><small>38 лет</small></span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <blockquote>«Пришёл практически с нуля. Анна всё объясняет последовательно, обращает внимание на дыхание и детали. Занятия помогают лучше чувствовать своё тело».</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">А</span><span><strong>Андрей</strong><small>43 года</small></span></figcaption>
+          </figure>
+          <figure class="review-card">
+            <blockquote>«Хожу на занятия к Даше. Практика активная, но без давления. Постепенно чувствую, что движения становятся свободнее».</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">Е</span><span><strong>Екатерина</strong><small>51 год</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="disclaimer">Отзывы приведены для демонстрации учебного макета.</p>
+      </div>
+    </section>
+
+    <!-- Стоимость -->
+    <section class="section" id="pricing" aria-labelledby="pricingTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Стоимость</p>
+          <h2 id="pricingTitle">Выберите удобный формат</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Первое занятие</h3>
+            <p class="price-card__value">700 ₽</p>
+            <p class="price-card__terms">Для знакомства со студией</p>
+          </article>
+          <article class="price-card">
+            <h3>Разовое посещение</h3>
+            <p class="price-card__value">1 000 ₽</p>
+            <p class="price-card__terms">Одно занятие</p>
+          </article>
+          <article class="price-card price-card--pass">
+            <span class="price-card__badge">Абонемент</span>
+            <h3>Абонемент на 4 занятия</h3>
+            <p class="price-card__value">3 600 ₽</p>
+            <p class="price-card__terms">900 ₽ за занятие, срок действия 30 дней</p>
+          </article>
+          <article class="price-card price-card--pass">
+            <span class="price-card__badge">Абонемент</span>
+            <h3>Абонемент на 8 занятий</h3>
+            <p class="price-card__value">6 400 ₽</p>
+            <p class="price-card__terms">800 ₽ за занятие, срок действия 30 дней</p>
+          </article>
+        </div>
+        <p class="pricing-note">Продолжительность каждого занятия — 60 минут.</p>
+        <div class="section__action">
+          <button class="btn btn--primary js-open-booking" type="button">Записаться на занятие</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section--sand" id="contacts" aria-labelledby="contactsTitle">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contactsTitle">Будем рады видеть вас</h2>
+        </div>
+        <div class="contacts__grid">
+          <div class="contacts__info">
+            <dl class="contact-list">
+              <div><dt>Адрес</dt><dd>Екатеринбург, ул. Белинского, 108, 2 этаж</dd></div>
+              <div><dt>Телефон</dt><dd><a href="tel:+73430000000">+7 (343) 000-00-00</a></dd></div>
+              <div><dt>Режим работы</dt><dd>По расписанию занятий</dd></div>
+            </dl>
+            <div class="socials" aria-label="Социальные сети">
+              <a href="https://vk.ru/club243697983" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+              <a href="https://t.me/flow_yoga_polina_bot" target="_blank" rel="noopener noreferrer">Telegram</a>
+              <a href="https://instagram.com/flowyoga_ekb" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+            <div class="contacts__cta">
+              <a class="btn btn--primary" href="#" data-bot-direct="vk">Записаться через ВКонтакте</a>
+              <a class="btn btn--outline" href="#" data-bot-direct="telegram">Записаться через Telegram</a>
+            </div>
+          </div>
+          <div class="map-card">
+            <iframe class="map-card__frame"
+                    src="https://yandex.ru/map-widget/v1/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D1%83%D0%BB.%20%D0%91%D0%B5%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20108&amp;z=16"
+                    title="Карта: Екатеринбург, улица Белинского, 108"
+                    loading="lazy"
+                    allowfullscreen></iframe>
+            <span class="map-card__badge">Учебная локация · адрес демонстрационный</span>
+            <p class="map-card__caption">Екатеринбург, ул. Белинского, 108 — учебная локация. В реальном проекте карта подключается после подтверждения фактического адреса.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--footer" href="#top" aria-label="Flow Yoga — на главную">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+            <path d="M20 31c0-8.5 4.5-13.5 12-15-1 8.5-5 13-12 15Z" fill="currentColor" opacity=".85"/>
+            <path d="M20 31c0-8.5-4.5-13.5-12-15 1 8.5 5 13 12 15Z" fill="currentColor" opacity=".55"/>
+            <path d="M20 31V13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="logo__text">Flow <em>Yoga</em></span>
+        </a>
+        <p class="footer__slogan">Движение в своём ритме</p>
+      </div>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <p>Меню</p>
+        <a href="#directions">Направления</a>
+        <a href="#about">О студии</a>
+        <a href="#teachers">Преподаватели</a>
+        <a href="#pricing">Стоимость</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__contacts">
+        <p>Контакты</p>
+        <a href="tel:+73430000000">+7 (343) 000-00-00</a>
+        <span>Екатеринбург, ул. Белинского, 108, 2 этаж</span>
+        <div class="footer__socials">
+          <a href="https://vk.ru/club243697983" target="_blank" rel="noopener noreferrer">VK</a>
+          <a href="https://t.me/flow_yoga_polina_bot" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://instagram.com/flowyoga_ekb" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div class="footer__booking">
+        <p>Запись</p>
+        <a href="#" data-bot-direct="vk">Записаться через ВКонтакте</a>
+        <a href="#" data-bot-direct="telegram">Записаться через Telegram</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© Flow Yoga · Учебный проект. Все данные вымышлены.</p>
+      <p>Сделано с заботой о вашем ритме</p>
+    </div>
+  </footer>
+
+  <!-- Выбор мессенджера для записи -->
+  <dialog class="booking-dialog" id="bookingDialog" aria-labelledby="bookingDialogTitle">
+    <button class="booking-dialog__close" type="button" data-close-booking aria-label="Закрыть окно">×</button>
+    <p class="eyebrow">Запись на занятие</p>
+    <h2 id="bookingDialogTitle">Выберите удобный мессенджер</h2>
+    <p class="booking-dialog__lead">Оба канала записи равноправны. Выберите тот, который удобнее именно вам.</p>
+    <div class="booking-dialog__options">
+      <button class="messenger" type="button" data-bot="vk">
+        <span class="messenger__icon messenger__icon--vk" aria-hidden="true">VK</span>
+        <span class="messenger__text">
+          <strong>Записаться через ВКонтакте</strong>
+          <small data-bot-note="vk">Ссылка будет добавлена после запуска бота</small>
+        </span>
+        <span class="messenger__arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="messenger" type="button" data-bot="telegram">
+        <span class="messenger__icon messenger__icon--tg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M21.7 4.3 18.9 20c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-5.5 10-9c.4-.4-.1-.6-.6-.3L7.3 13.5 2 11.9c-1-.3-1-1 .2-1.4l18.2-7c.8-.3 1.5.2 1.3 1.8Z"/></svg>
+        </span>
+        <span class="messenger__text">
+          <strong>Записаться через Telegram</strong>
+          <small data-bot-note="telegram">Бот в разработке — ссылка будет добавлена</small>
+        </span>
+        <span class="messenger__arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+    <p class="booking-dialog__status" id="bookingStatus" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
